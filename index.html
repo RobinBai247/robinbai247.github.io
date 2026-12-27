@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Rubing (Robin) Bai — cybersecurity student at Monash University. Projects, background and interests.">
+  <title>Robin Bai | Portfolio</title>
+  <style>
+    :root {
+      --background: #f7f5f0;
+      --paper: #ffffff;
+      --ink: #243c36;
+      --muted: #596b64;
+      --accent: #355f50;
+      --line: #dce3db;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 5px;
+    }
+    .wrap { width: min(1040px, 90%); margin: auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 25px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { font-weight: 750; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 20px; }
+    nav a { font-size: .9rem; text-decoration: none; }
+    .hero { padding: 95px 0 75px; max-width: 800px; }
+    .eyebrow {
+      color: var(--accent);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 18px 0;
+      font-size: clamp(2.8rem, 7vw, 5rem);
+      letter-spacing: -.055em;
+      line-height: 1.08;
+    }
+    h2 { font-size: 1.8rem; letter-spacing: -.03em; }
+    h3 { margin-top: 0; line-height: 1.4; }
+    p { color: var(--muted); }
+    .intro { font-size: 1.18rem; max-width: 690px; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+    .button {
+      display: inline-block;
+      padding: 10px 19px;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 650;
+    }
+    .primary { background: var(--accent); color: white; }
+    section { padding: 35px 0; scroll-margin-top: 20px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .card {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--paper);
+    }
+    .project { border-top: 4px solid var(--accent); }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+    .tag {
+      background: #edf2ec;
+      color: var(--accent);
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: .8rem;
+    }
+    li { margin-bottom: 8px; color: var(--muted); }
+    .meta { font-size: .85rem; }
+    .contact { padding-bottom: 70px; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 22px 0;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+    @media (max-width: 640px) {
+      header { align-items: flex-start; flex-direction: column; }
+      nav { gap: 16px; }
+      .hero { padding: 60px 0 40px; }
+      .grid { grid-template-columns: 1fr; }
+      .card { padding: 23px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">Robin Bai.</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="eyebrow">Cybersecurity · Risk · Business Analysis</div>
+        <h1>Hi, I'm Rubing.<br>You can call me Robin.</h1>
+        <p class="intro">
+          A Master of Cybersecurity student at Monash University,
+          interested in understanding systems, protecting information
+          and connecting technical ideas with people's needs.
+        </p>
+        <p>Based in Melbourne, Australia.</p>
+        <div class="links">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button" href="https://github.com/RobinBai247">
+            GitHub profile
+          </a>
+        </div>
+      </div>
+
+      <section id="about">
+        <div class="eyebrow">A little about me</div>
+        <h2>Technology, with people in mind.</h2>
+        <p>
+          I hold a Bachelor of Engineering in Information Security from
+          North China University of Technology and am continuing my
+          studies at Monash University.
+        </p>
+        <p>
+          My interests include cybersecurity, IT risk and business
+          analysis. Through academic projects, I have worked with
+          Python, SQL, database design and computer networking.
+          My previous roles have also involved customer communication,
+          documentation and administrative support.
+        </p>
+        <div class="tags" aria-label="Skills and study areas">
+          <span class="tag">Python</span>
+          <span class="tag">SQL</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Database Design</span>
+          <span class="tag">Computer Networking</span>
+          <span class="tag">Systems Thinking</span>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="eyebrow">Selected academic work</div>
+        <h2>Projects</h2>
+        <article class="card project">
+          <p class="meta">UNDERGRADUATE CAPSTONE · 2025</p>
+          <h3>Identity Authentication System with Salted Password Hashing</h3>
+          <p>
+            A Python-based client–server authentication prototype
+            developed for my undergraduate capstone project.
+          </p>
+          <ul>
+            <li>
+              Created a Tkinter interface for registration, login,
+              password changes and administrator account management.
+            </li>
+            <li>
+              Used SQLite to store account records and separated
+              interface, business logic and data access responsibilities.
+            </li>
+            <li>
+              Implemented salted password hashing, role checks,
+              parameterised database queries and input validation.
+            </li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Tkinter</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Client–Server Architecture</span>
+          </div>
+          <p class="meta">
+            Educational prototype. This project is presented as academic
+            work and is not intended for production authentication.
+          </p>
+        </article>
+      </section>
+
+      <section id="background">
+        <div class="eyebrow">My background</div>
+        <h2>Learning & experience</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Education</h3>
+            <p>
+              <strong>Master of Cybersecurity</strong><br>
+              Monash University<br>
+              <span class="meta">2026–2028 · Expected</span>
+            </p>
+            <p>
+              <strong>Bachelor of Engineering</strong><br>
+              Information Security<br>
+              North China University of Technology<br>
+              <span class="meta">2021–2025</span>
+            </p>
+          </article>
+          <article class="card">
+            <h3>Beyond coursework</h3>
+            <ul>
+              <li>
+                Supported customer requirements communication and
+                proposal documentation during an internship at NSFOCUS.
+              </li>
+              <li>
+                Gained administrative and customer service experience.
+              </li>
+              <li>
+                Led a 10-member university careers editorial team.
+              </li>
+              <li>
+                Volunteered as a mathematics and English tutor for
+                primary school students.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="eyebrow">Let's connect</div>
+        <h2>Open to learning and contributing.</h2>
+        <p>
+          I welcome conversations about internships, suitable entry-level
+          opportunities and projects in cybersecurity, IT risk and
+          business analysis.
+        </p>
+        <a class="button" href="https://github.com/RobinBai247">
+          Find me on GitHub
+        </a>
+      </section>
+    </main>
+
+    <footer>Rubing (Robin) Bai · Melbourne, Australia</footer>
+  </div>
+</body>
+</html>
